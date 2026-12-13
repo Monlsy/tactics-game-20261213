@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashen Banner — Turn-Based Tactics</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #171a21; }
+  body { display: flex; flex-direction: column; align-items: center; min-height: 100vh; }
+  canvas { display: block; width: 1280px; height: 800px; cursor: pointer; }
+  p { color: #9aa3b2; font: 14px "Trebuchet MS", Verdana, sans-serif; margin: 10px 0 20px; }
+  p b { color: #eef1f5; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800"></canvas>
+<p><b>Ashen Banner</b> — click a warden to move, click a foe in red to attack. <b>A</b> ability · <b>Tab</b> cycle · <b>Space</b> end turn · <b>Esc</b> deselect · <b>M</b> sound. Three maps, one road home.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
